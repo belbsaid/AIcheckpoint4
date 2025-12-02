@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover and explore amazing movies with beautiful UI cards. Browse by genre, search your favorites, and dive into detailed movie information."
+    />
+    <meta
+      name="keywords"
+      content="movies, film explorer, movie database, cinema, entertainment"
+    />
+    <meta name="author" content="Movie Explorer" />
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Movie Explorer - Discover Amazing Films"
+    />
+    <meta
+      property="og:description"
+      content="Browse and explore a curated collection of movies with stunning visuals and detailed information."
+    />
+    <meta property="og:image" content="assets/logo.png" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="../.gemini/antigravity/brain/e1b09770-c709-4025-9e75-ee3ef3418b24/movie_app_logo_1764690845614.png"
+    />
+
+    <title>Movie Explorer - Discover Amazing Films</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="header-top">
+          <!-- Logo -->
+          <a
+            href="#"
+            class="logo"
+            onclick="filterByGenre('All'); return false;"
+          >
+            <img
+              src="../.gemini/antigravity/brain/e1b09770-c709-4025-9e75-ee3ef3418b24/movie_app_logo_1764690845614.png"
+              alt="Movie Explorer Logo"
+              class="logo-img"
+            />
+            <span class="logo-text">CineVerse</span>
+          </a>
+
+          <!-- Search Bar -->
+          <div class="search-container">
+            <svg
+              class="search-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.35-4.35" />
+            </svg>
+            <input
+              type="search"
+              id="search-input"
+              class="search-input"
+              placeholder="Search movies, actors, directors..."
+              aria-label="Search movies"
+            />
+          </div>
+        </div>
+
+        <!-- Genre Filters -->
+        <div
+          id="genre-filters"
+          class="genre-filters"
+          role="navigation"
+          aria-label="Genre filters"
+        >
+          <!-- Dynamically populated by JavaScript -->
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <h1 class="section-title">Trending Movies</h1>
+
+      <!-- Movies Grid -->
+      <div id="movies-grid" class="movies-grid" role="list">
+        <!-- Dynamically populated by JavaScript -->
+      </div>
+    </main>
+
+    <!-- Movie Modal -->
+    <div
+      id="movie-modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <!-- Dynamically populated by JavaScript -->
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/mockData.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
